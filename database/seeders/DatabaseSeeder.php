@@ -14,8 +14,8 @@ class DatabaseSeeder extends Seeder
         // 1. Crear Administrador
         User::create([
             'name' => 'Administrador General',
-            'email' => 'admin@adopciones.com',
-            'password' => Hash::make('password123'),
+            'email' => 'admin@gmail.com',
+            'password' => Hash::make('123456'),
             'role' => 'admin',
             'telefono' => '962000001',
         ]);
@@ -23,8 +23,8 @@ class DatabaseSeeder extends Seeder
         // 2. Crear Refugio
         $refugio = User::create([
             'name' => 'Refugio Huánuco Mascotas',
-            'email' => 'refugio@adopciones.com',
-            'password' => Hash::make('password123'),
+            'email' => 'refugio@gmail.com',
+            'password' => Hash::make('123456'),
             'role' => 'refugio',
             'telefono' => '962000002',
             'direccion' => 'Av. Universitaria 123, Amarilis',
@@ -33,8 +33,8 @@ class DatabaseSeeder extends Seeder
         // 3. Crear Adoptante
         $adoptante = User::create([
             'name' => 'Alessandro Llanto',
-            'email' => 'adoptante@adopciones.com',
-            'password' => Hash::make('password123'),
+            'email' => 'adoptante@gmail.com',
+            'password' => Hash::make('123456'),
             'role' => 'adoptante',
             'telefono' => '962000003',
             'direccion' => 'Jirón Dos de Mayo 456, Huánuco',
