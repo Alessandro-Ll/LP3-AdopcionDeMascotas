@@ -34,4 +34,9 @@ class Mascota extends Model
     {
         return $this->hasMany(SolicitudAdopcion::class, 'mascota_id');
     }
+
+    public function user()
+    {
+        return $this->belongsTo(User::class, 'user_id');
+    }
 }

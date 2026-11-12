@@ -41,6 +41,8 @@
                     <a href="{{ route('adoptante.dashboard') }}">Mis Solicitudes</a>
                 @elseif(Auth::user()->role === 'refugio')
                     <a href="{{ route('refugio.dashboard') }}">Panel Refugio</a>
+                @elseif(Auth::user()->role === 'admin')
+                    <a href="{{ route('admin.dashboard') }}">Panel Admin</a>
                 @endif
                 <form action="{{ route('logout') }}" method="POST" style="display:inline;">
                     @csrf

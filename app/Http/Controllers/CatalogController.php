@@ -22,7 +22,7 @@ class CatalogController extends Controller
 
     public function show($id)
     {
-        $mascota = Mascota::with('user')->findOrFail($id);
+        $mascota = Mascota::with('refugio')->findOrFail($id);
         return view('catalog.show', compact('mascota'));
     }
 }
